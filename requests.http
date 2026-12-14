@@ -1,0 +1,11 @@
+### Discounted order
+POST http://localhost:8081/api/shipping/quote
+Content-Type: application/json
+
+{"subtotal": 120, "coupon": 30}
+
+### Large order
+POST http://localhost:8081/api/shipping/quote
+Content-Type: application/json
+
+{"subtotal": 150, "coupon": 20}
