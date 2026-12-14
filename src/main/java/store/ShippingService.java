@@ -8,7 +8,7 @@ public class ShippingService {
 
     public Quote quote(int subtotal, int coupon) {
         int payable = subtotal - coupon;
-        int shippingFee = subtotal >= 100 ? 0 : 15;
+        int shippingFee = payable >= 100 ? 0 : 15;
         return new Quote(payable, shippingFee, payable + shippingFee);
     }
 }
